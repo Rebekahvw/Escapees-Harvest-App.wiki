@@ -18,5 +18,6 @@ Requirements:
 * Users should be able to reset their password
 * Users should be able to add logs to their account
 * Users should be able to add log entries to existing logs on their account
+* Users should be able to view their log entries
 
 To read the user stories and corresponding user acceptance tests for this sprint, visit this project's [Taiga page.](https://tree.taiga.io/project/rebekahvw-sdp-project/backlog)
