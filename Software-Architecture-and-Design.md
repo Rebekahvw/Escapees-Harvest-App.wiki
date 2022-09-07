@@ -25,11 +25,24 @@ The state diagram below depicts how the objects of the system interact to provid
 
 ![state diagram drawio (3)](https://user-images.githubusercontent.com/101238947/187484099-eb5c51aa-fbe3-4d8f-bc65-59b59da6942a.png)
 
+## Process view
+
+Process views provide information on system processes and how they communicate. This includes some non-functional requirements, as the process view is concerned with how the system behaves when running. The following activity diagrams depicts a process view of the system. They depict what actions the Harvest user, Firebase/Firestore and the Android application itself take when the app runs. Activity diagrams are behavioural diagrams. 
+
+### Register and Log in
+
+Our users fill in their details, to be validated by firebase and stored in firebase. The app will display login, register and profile activities as required.
+
+![Register and Log In Activity diagram drawio](https://user-images.githubusercontent.com/101238947/188878188-ceb97526-9f2d-4de7-8d5e-92fb607a8abb.png)
+
+### Create logs and log entries
+
+Users use the UI to fill in the details of a new log, and when they opt to add the log, it is saved in firestore and displayed on the user's profile page.
+
 
 ## Scenarios or Use Case view
 
 This view represents the way that roles interact with the system to achieve goals. Use case diagrams, which are behavioural diagrams, are used to represent the use case view. The use case diagram below depicts the goals of our users, which is to add logs and add log entries to those logs. The diagram also depicts the use cases that are required for those base cases to be complete.
 
 ![use case diagram drawio (1)](https://user-images.githubusercontent.com/101238947/188766369-6e15f370-18de-48c3-9d11-dcc5fbe3fdb4.png)
-
 
