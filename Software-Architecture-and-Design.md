@@ -24,6 +24,8 @@ The main actors in our system are the users of our application.
 The state diagram below demonstrates how the state of our system changes as events occur throughout the registration and login process. 
 
 ![state diagram drawio (3) drawio](https://user-images.githubusercontent.com/101238947/188938971-7e817409-be2a-4a5a-90b6-b21e44ac3f43.png)
+![log creation state drawio](https://user-images.githubusercontent.com/102525140/188964958-6c8867fd-6d30-4f7b-a798-ccf64c57f4d2.png)
+![log entry state drawio](https://user-images.githubusercontent.com/102525140/188964972-f957c926-beda-4a69-8eb4-04d25507cf4a.png)
 
 
 ## Deployment View
@@ -40,6 +42,7 @@ The mobile application passes information to several Firebase, Google Cloud, and
 Process views provide information on system processes and how they communicate. This includes some non-functional requirements, as the process view is concerned with how the system behaves when running. The following activity diagrams depicts a process view of the system. They depict what actions the Harvest user, Firebase/Firestore and the Android application itself take when the app runs. Activity diagrams are behavioural diagrams. 
 
 ### Register and Log in
+![Log creation activity diagram drawio](https://user-images.githubusercontent.com/102525140/188964898-e213df2a-4b4c-442e-9f00-df46fce38922.png)
 
 Our users fill in their details, to be validated and stored by Firebase Authentication. The Harvest app will display login, register and profile user interfaces as required throughout this process.
 
