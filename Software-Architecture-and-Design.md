@@ -30,7 +30,8 @@ The state diagram below demonstrates how the state of our system changes as even
 
 The development view is concerned with how the software is connected from the programmer's point of view. Independent systems are represented as components in a component diagram, such as the one below. Component diagrams place emphasis on components and how they interface with the rest of the system. 
 
-![component diagram drawio (1)](https://user-images.githubusercontent.com/101238947/188938942-03821dc8-ae2d-43f6-8e8d-313bfd9364a0.png)
+![component diagram drawio (2)](https://user-images.githubusercontent.com/101238947/188948541-fe78e627-0cfa-48c1-bc8a-567a2c0a2f74.png)
+
 
 The mobile application passes information to several Firebase, Google Cloud, and Firestore interfaces which authenticate and store the provided information. When a user uses our application, they must be authenticated by the operations provided by the Firebase Authentication interface before they can access the app's features. Log creation is currently the main feature of our app; this includes creating a log and the log entries attached to it. The information in each newly created log or log entry is passed to Firestore to be saved and stored. Google Cloud and the Firebase Console are both important interfaces used by Firestore to handle data and logic as requested.
 
@@ -47,6 +48,15 @@ Our users fill in their details, to be validated and stored by Firebase Authenti
 ### Create logs and log entries
 
 Users use the UI to fill in the details of a new log, and when they opt to add the log, the document is saved in Firestore and displayed on the user's profile page.
+
+## Physical view
+
+The physical view maps software to hardware and is concerned with the physical aspects of the system such as how it is physically distributed and how the distributed parts are physically connected. This view describes the system from the point of view of the system engineer.
+
+The following deployment diagram describes the physical view of our system; it demonstrates how physical android devices map to software components such as Google, Firebase and Firestore.
+
+![deployment diagram drawio (1)](https://user-images.githubusercontent.com/101238947/188948948-fa382e39-ca1d-4b93-be00-0940978a7456.png)
+
 
 ## Scenarios or Use Case view
 
