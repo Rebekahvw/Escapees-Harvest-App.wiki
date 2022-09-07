@@ -26,4 +26,10 @@ The state diagram below depicts how the objects of the system interact to provid
 ![state diagram drawio (3)](https://user-images.githubusercontent.com/101238947/187484099-eb5c51aa-fbe3-4d8f-bc65-59b59da6942a.png)
 
 
+## Scenarios or Use Case view
+
+This view represents the way that roles interact with the system to achieve goals. Use case diagrams, which are behavioural diagrams, are used to represent the use case view. The use case diagram below depicts the goals of our users, which is to add logs and add log entries to those logs. The diagram also depicts the use cases that are required for those base cases to be complete.
+
+![use case diagram drawio (1)](https://user-images.githubusercontent.com/101238947/188766369-6e15f370-18de-48c3-9d11-dcc5fbe3fdb4.png)
+
 
