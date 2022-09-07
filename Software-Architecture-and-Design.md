@@ -19,11 +19,18 @@ Below we describe our system architecture in terms of the viewpoints that compri
 
 The logical view supports the functionality (or services) that the system should provide to its users. It includes the decomposition of the system into key abstractions in the form of objects and classes, which make use of inheritance and encapsulation.
 
-The actors in our system are the users of our application. 
+The main actors in our system are the users of our application. 
 
 The state diagram below depicts how the objects of the system interact to provide the account creation and login functionality to users.
 
 ![state diagram drawio (3)](https://user-images.githubusercontent.com/101238947/187484099-eb5c51aa-fbe3-4d8f-bc65-59b59da6942a.png)
+
+## Deployment View
+
+The development view is concerned with how the software is connected from the programmer's point of view. Independent systems are represented as components in a component diagram, such as the one below. Component diagrams place emphasis on components and how they interface with the rest of the system.
+
+
+.
 
 ## Process view
 
@@ -37,7 +44,7 @@ Our users fill in their details, to be validated by firebase and stored in fireb
 
 ### Create logs and log entries
 
-Users use the UI to fill in the details of a new log, and when they opt to add the log, it is saved in firestore and displayed on the user's profile page.
+Users use the UI to fill in the details of a new log, and when they opt to add the log, it is saved in Firestore and displayed on the user's profile page.
 
 
 ## Scenarios or Use Case view
