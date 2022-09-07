@@ -29,8 +29,8 @@ The state diagram below depicts how the objects of the system interact to provid
 
 The development view is concerned with how the software is connected from the programmer's point of view. Independent systems are represented as components in a component diagram, such as the one below. Component diagrams place emphasis on components and how they interface with the rest of the system.
 
+![component diagram drawio](https://user-images.githubusercontent.com/101238947/188937093-8227fc25-1f0e-42ad-887b-ee41cc6c13f3.png)
 
-.
 
 ## Process view
 
