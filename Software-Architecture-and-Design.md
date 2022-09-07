@@ -21,16 +21,18 @@ The logical view supports the functionality (or services) that the system should
 
 The main actors in our system are the users of our application. 
 
-The state diagram below depicts how the objects of the system interact to provide the account creation and login functionality to users.
+The state diagram below demonstrates how the state of our system changes as events occur throughout the registration and login process. 
 
-![state diagram drawio (3)](https://user-images.githubusercontent.com/101238947/187484099-eb5c51aa-fbe3-4d8f-bc65-59b59da6942a.png)
+![state diagram drawio (3) drawio](https://user-images.githubusercontent.com/101238947/188938971-7e817409-be2a-4a5a-90b6-b21e44ac3f43.png)
+
 
 ## Deployment View
 
-The development view is concerned with how the software is connected from the programmer's point of view. Independent systems are represented as components in a component diagram, such as the one below. Component diagrams place emphasis on components and how they interface with the rest of the system.
+The development view is concerned with how the software is connected from the programmer's point of view. Independent systems are represented as components in a component diagram, such as the one below. Component diagrams place emphasis on components and how they interface with the rest of the system. 
 
-![component diagram drawio](https://user-images.githubusercontent.com/101238947/188937093-8227fc25-1f0e-42ad-887b-ee41cc6c13f3.png)
+![component diagram drawio (1)](https://user-images.githubusercontent.com/101238947/188938942-03821dc8-ae2d-43f6-8e8d-313bfd9364a0.png)
 
+The mobile application passes information to several Firebase, Google Cloud, and Firestore interfaces which authenticate and store the provided information. When a user uses our application, they must be authenticated by the operations provided by the Firebase Authentication interface before they can access the app's features. Log creation is currently the main feature of our app; this includes creating a log and the log entries attached to it. The information in each newly created log or log entry is passed to Firestore to be saved and stored. Google Cloud and the Firebase Console are both important interfaces used by Firestore to handle data and logic as requested.
 
 ## Process view
 
@@ -38,18 +40,17 @@ Process views provide information on system processes and how they communicate. 
 
 ### Register and Log in
 
-Our users fill in their details, to be validated by firebase and stored in firebase. The app will display login, register and profile activities as required.
+Our users fill in their details, to be validated and stored by Firebase Authentication. The Harvest app will display login, register and profile user interfaces as required throughout this process.
 
 ![Register and Log In Activity diagram drawio](https://user-images.githubusercontent.com/101238947/188878188-ceb97526-9f2d-4de7-8d5e-92fb607a8abb.png)
 
 ### Create logs and log entries
 
-Users use the UI to fill in the details of a new log, and when they opt to add the log, it is saved in Firestore and displayed on the user's profile page.
-
+Users use the UI to fill in the details of a new log, and when they opt to add the log, the document is saved in Firestore and displayed on the user's profile page.
 
 ## Scenarios or Use Case view
 
-This view represents the way that roles interact with the system to achieve goals. Use case diagrams, which are behavioural diagrams, are used to represent the use case view. The use case diagram below depicts the goals of our users, which is to add logs and add log entries to those logs. The diagram also depicts the use cases that are required for those base cases to be complete.
+This view represents the way that roles interact with the system to achieve goals. Use case diagrams, which are behavioural diagrams, are used to represent the use case view. The use case diagram below depicts the goals of our users, which is to add logs and add log entries to those logs. The diagram also depicts the use cases that are required for those base cases to be complete. Registration and login are required for our users to complete their goals, and Firebase authenticates and stores information accordingly.
 
 ![use case diagram drawio (1)](https://user-images.githubusercontent.com/101238947/188766369-6e15f370-18de-48c3-9d11-dcc5fbe3fdb4.png)
 
