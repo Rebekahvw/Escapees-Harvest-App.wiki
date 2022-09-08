@@ -34,7 +34,7 @@ Sharing logs and comparing logs
 Possibly trading produce with other app users
 
 
-**Current Project Status **
+**Current Project Status**
 
 Users can register an account, and use their credentials to login. They can create logs (for each of their gardens/allotments) and add entries into their logs as required. 
 
