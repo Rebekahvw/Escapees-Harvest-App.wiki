@@ -13,13 +13,16 @@ In recent times there has been a greater push towards sustainability and food so
 Users of this system should be able to use Harvest to keep track of their crops and use the statistics produced by the app to better their yield, educate themselves and others. 
 
 **Purpose of the system**
+
 The purpose of the Harvest app is that it will make keeping track of crop production much easier and more efficient. This will allow people's hobbies to become a lucrative means of earning an income. This can also allow like-minded individuals and hobbyists to compare/share tips and advice on how to grow their gardens. 
 
 **Scope of the system/Deliverables**
+
 Sprint 1:
 Deliverables of this sprint include the creation of the UI. This includes the register page that takes in users credentials (email address) and requires the creation of a username and password. These credentials are then used in the login page. The second and third deliverables are the creation of logs (which represent a garden/allotment) and the inputting of details (type of plant and weight of harvested produce, as well as the time that the log or log entry was created) into a user's log. Each user can have many logs associated with their account.
 
 **Sprint 2 - 4:**
+
 Here are items currently on the backlog for future sprints. In order from highest to lowest priority: 
 
 1. 	Informational/ Statistical features:
@@ -32,9 +35,11 @@ Possibly trading produce with other app users
 
 
 **Current Project Status **
+
 Users can register an account, and use their credentials to login. They can create logs (for each of their gardens/allotments) and add entries into their logs as required. 
 
 **Proposed system**
+
 General Project Information: 
 * Keep track of the food they have sowed/planted/harvested  
 * View analytics of their food yield (e.g. weight harvested this month, predictions for future yields, etc.)  
