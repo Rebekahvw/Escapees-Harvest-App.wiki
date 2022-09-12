@@ -63,8 +63,7 @@ The physical view maps software to hardware and is concerned with the physical a
 
 The following deployment diagram describes the physical view of our system; it demonstrates how physical android devices map to software components such as Google, Firebase and Firestore.
 
-![deployment diagram drawio (1)](https://user-images.githubusercontent.com/101238947/188948948-fa382e39-ca1d-4b93-be00-0940978a7456.png)
-
+![deployment diagram drawio (2)](https://user-images.githubusercontent.com/101238947/189776174-9fd70c40-1e20-4178-9380-2dbbf6eabc78.png)
 
 ## Scenarios or Use Case view
 
